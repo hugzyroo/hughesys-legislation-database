@@ -1,8 +1,8 @@
 {
-  "checked_at_utc": "2026-12-06T01:47:33.497029+00:00",
-  "checked": 28,
-  "tracked": 28,
-  "errors": 0,
+  "checked_at_utc": "2026-12-13T02:17:03.712522+00:00",
+  "checked": 0,
+  "tracked": 29,
+  "errors": 29,
   "pending_count": 0,
   "pending_acts": [],
   "source": "Official PDF fingerprint comparison; not a legal-text audit"
