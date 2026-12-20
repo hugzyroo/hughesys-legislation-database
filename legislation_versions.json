@@ -27,6 +27,13 @@
     "pdf_url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11657",
     "sha256": "4a5e483f3abb86494ca1ae3543656a0d662202296dfe63d3f7d352f76129b8a9"
   },
+  "Care and Protection of Children Act 2007": {
+    "name": "Care and Protection of Children Act 2007",
+    "official_page": "https://legislation.nt.gov.au/en/Legislation/CARE-AND-PROTECTION-OF-CHILDREN-ACT-2007",
+    "pdf_bytes": 905555,
+    "pdf_url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11659",
+    "sha256": "6012ed964b9c5fc5cda40876d95fdad2d23e916a3f98b1659c93168252515a69"
+  },
   "Criminal Code Act 1983": {
     "name": "Criminal Code Act 1983",
     "official_page": "https://legislation.nt.gov.au/en/Legislation/CRIMINAL-CODE-ACT-1983",
@@ -79,9 +86,9 @@
   "Liquor Act 2019": {
     "name": "Liquor Act 2019",
     "official_page": "https://legislation.nt.gov.au/en/Legislation/LIQUOR-ACT-2019",
-    "pdf_bytes": 876333,
+    "pdf_bytes": 878594,
     "pdf_url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12371",
-    "sha256": "815f7205467f93a917b030c95832d59e158fad965342d09d649fdf598248c814"
+    "sha256": "f93e71d61ef6a0cb81a910e4fb411687ef8db7ecc3a823f793faafad72eee3ba"
   },
   "Mental Health and Related Services Act 1998": {
     "name": "Mental Health and Related Services Act 1998",
@@ -100,9 +107,9 @@
   "Motor Vehicles Act 1949": {
     "name": "Motor Vehicles Act 1949",
     "official_page": "https://legislation.nt.gov.au/en/Legislation/MOTOR-VEHICLES-ACT-1949",
-    "pdf_bytes": 786481,
+    "pdf_bytes": 789918,
     "pdf_url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12020",
-    "sha256": "5d031eec8f5ebfc8bdeac6d655fed1564ff5144100da216ae4b9827eb24a899c"
+    "sha256": "801d676faf318db356afaa8ff48e3a1e47644b814cfe7b9587fb1ec95bf8c1ee"
   },
   "Northern Territory Aboriginal Sacred Sites Act 1989": {
     "name": "Northern Territory Aboriginal Sacred Sites Act 1989",
@@ -121,16 +128,16 @@
   "Police Administration Act 1978": {
     "name": "Police Administration Act 1978",
     "official_page": "https://legislation.nt.gov.au/en/Legislation/POLICE-ADMINISTRATION-ACT-1978",
-    "pdf_bytes": 914545,
+    "pdf_bytes": 926449,
     "pdf_url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12106",
-    "sha256": "a247904fa48b843266f35cf21ae7a9f9a4f1308396bedfe4e1a188777dba5acf"
+    "sha256": "9b0a1462493911005f0a88c42d23891d62205ac36d03a9a77d00db54b927dd88"
   },
   "Serious Crime Control Act 2009": {
     "name": "Serious Crime Control Act 2009",
     "official_page": "https://legislation.nt.gov.au/en/Legislation/SERIOUS-CRIME-CONTROL-ACT-2009",
-    "pdf_bytes": 392557,
+    "pdf_bytes": 376465,
     "pdf_url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11891",
-    "sha256": "01f4f80a5233a7cf126e5c0a8890cc22a4b75f98d2fb2018dc4405d8233464a9"
+    "sha256": "653cee3325ef1176cca22ab72050980ca5cdbf9089079f6132f13e7427fa94db"
   },
   "Serious Sex Offenders Act 2013": {
     "name": "Serious Sex Offenders Act 2013",
@@ -170,9 +177,9 @@
   "Traffic Act 1987": {
     "name": "Traffic Act 1987",
     "official_page": "https://legislation.nt.gov.au/en/Legislation/TRAFFIC-ACT-1987",
-    "pdf_bytes": 642586,
+    "pdf_bytes": 642951,
     "pdf_url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12229",
-    "sha256": "2782e6a5fca947608321358e3df6142686d6d95132031d9c783ded0137aed5ce"
+    "sha256": "27753fc8515c7e183cce137ff86410cba804feae7b544dee7e8b8d3858781b06"
   },
   "Trespass Act 2023": {
     "name": "Trespass Act 2023",
@@ -184,9 +191,9 @@
   "Weapons Control Act 2001": {
     "name": "Weapons Control Act 2001",
     "official_page": "https://legislation.nt.gov.au/en/Legislation/WEAPONS-CONTROL-ACT-2001",
-    "pdf_bytes": 298691,
+    "pdf_bytes": 402316,
     "pdf_url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12275",
-    "sha256": "db0a45a7edbe60f3757cb8ca2f97e8328207a722d92a0f37bc26687e0bb19f6a"
+    "sha256": "87151c794e9408bf192af5494e68157216975dc3ffa697849c70ff2ff6799aa2"
   },
   "Youth Justice Act 2005": {
     "name": "Youth Justice Act 2005",

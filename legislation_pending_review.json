@@ -1,1 +1,32 @@
-{}
+{
+  "Liquor Act 2019": {
+    "detected_at_utc": "2026-12-20T05:30:52.022755+00:00",
+    "official_page": "https://legislation.nt.gov.au/en/Legislation/LIQUOR-ACT-2019",
+    "pdf_sha256": "f93e71d61ef6a0cb81a910e4fb411687ef8db7ecc3a823f793faafad72eee3ba"
+  },
+  "Motor Vehicles Act 1949": {
+    "detected_at_utc": "2026-12-20T05:30:52.022755+00:00",
+    "official_page": "https://legislation.nt.gov.au/en/Legislation/MOTOR-VEHICLES-ACT-1949",
+    "pdf_sha256": "801d676faf318db356afaa8ff48e3a1e47644b814cfe7b9587fb1ec95bf8c1ee"
+  },
+  "Police Administration Act 1978": {
+    "detected_at_utc": "2026-12-20T05:30:52.022755+00:00",
+    "official_page": "https://legislation.nt.gov.au/en/Legislation/POLICE-ADMINISTRATION-ACT-1978",
+    "pdf_sha256": "9b0a1462493911005f0a88c42d23891d62205ac36d03a9a77d00db54b927dd88"
+  },
+  "Serious Crime Control Act 2009": {
+    "detected_at_utc": "2026-12-20T05:30:52.022755+00:00",
+    "official_page": "https://legislation.nt.gov.au/en/Legislation/SERIOUS-CRIME-CONTROL-ACT-2009",
+    "pdf_sha256": "653cee3325ef1176cca22ab72050980ca5cdbf9089079f6132f13e7427fa94db"
+  },
+  "Traffic Act 1987": {
+    "detected_at_utc": "2026-12-20T05:30:52.022755+00:00",
+    "official_page": "https://legislation.nt.gov.au/en/Legislation/TRAFFIC-ACT-1987",
+    "pdf_sha256": "27753fc8515c7e183cce137ff86410cba804feae7b544dee7e8b8d3858781b06"
+  },
+  "Weapons Control Act 2001": {
+    "detected_at_utc": "2026-12-20T05:30:52.022755+00:00",
+    "official_page": "https://legislation.nt.gov.au/en/Legislation/WEAPONS-CONTROL-ACT-2001",
+    "pdf_sha256": "87151c794e9408bf192af5494e68157216975dc3ffa697849c70ff2ff6799aa2"
+  }
+}
