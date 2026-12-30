@@ -3,14 +3,7 @@
   "checked": 29,
   "tracked": 29,
   "errors": 0,
-  "pending_count": 6,
-  "pending_acts": [
-    "Liquor Act 2019",
-    "Motor Vehicles Act 1949",
-    "Police Administration Act 1978",
-    "Serious Crime Control Act 2009",
-    "Traffic Act 1987",
-    "Weapons Control Act 2001"
-  ],
+  "pending_count": 0,
+  "pending_acts": [],
   "source": "Official PDF fingerprint comparison; not a legal-text audit"
 }
